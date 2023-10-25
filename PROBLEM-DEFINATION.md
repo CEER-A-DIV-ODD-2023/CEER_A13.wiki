@@ -12,6 +12,7 @@ _**Increasing solar energy adoption has led to a growing demand for efficient an
 
 ## IDENTIFYING CLIENTS OBJECTIVES
 |SI NO.|BJECTIVES|
+|------|---------|
 |1|THE SIZE OF THE  MACHINE SHOULD BE 2FT-2FT|
 |2|THE COST OF MACHINE  SHOULD BE 3000|
 |3|THE WEIGHT OF MACHINE SHOULD BE MAXIMUM 3-5KG|
