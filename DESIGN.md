@@ -1,0 +1,1 @@
+![WhatsApp Image 2023-10-23 at 11 50 14 PM](https://github.com/sanjeevkumar016/automatic-solarpanel-cleaning-machine/assets/147231710/359162bc-1245-41c5-940f-a7bcd7bcafb3)
