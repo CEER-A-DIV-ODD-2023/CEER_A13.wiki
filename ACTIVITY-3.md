@@ -1,7 +1,7 @@
 # MORPHOLOGICAL CHART
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
-|1.|cleaning MATERIAL | WIPER|
-|2.|user interface|buttons|H-BRIDGE|DC MOTOR |12V BATTERY|
-|3.| indication | sound system | machine on/off | LED |
-|4.| MECHANISAM| RICK AND PINION|
+|1.|CLEANING MATERIAL |![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/7b233ef8-3898-4c4e-a620-4722b3c78018) WIPER|![cylinder-brushes-mounted-on-steel-tube-1461348994](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/821f22d2-0847-4d92-8f00-2625b748a774) BRUSH|
+|2.|COMPONENTS|![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/dc23cc26-4705-4a10-a9db-bc5f3ddad623) BUTTONS|![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/86fc3e26-9aca-44ee-a0a3-8dfa66e42afa) H BRIDGE|![images (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/53ad3517-89e7-453f-8aac-98e61a441696)DC MOTOR|![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/458f7e02-384d-4b1a-835b-945ab6c72f3c) Standard 5V 2A Power Supply with Dual Pin DC Plug |
+|3.| INDICATION| sound system | machine on/off |![41yEcVSaOFL](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/30a26cc8-8176-4abe-baa8-818a308c1b39)LED |
+|4.| MECHANISAM|![download (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/119f151e-1aae-4eaa-a8c8-e2c6f41babd1) rack and pinion|
