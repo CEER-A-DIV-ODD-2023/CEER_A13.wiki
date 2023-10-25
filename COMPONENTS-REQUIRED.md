@@ -1,0 +1,17 @@
+**1] SOLAR PANEL**
+
+**2] ARDUINO UNO**
+
+**3] H-BRIDGE**
+
+**4] D.C MOTOR**
+
+**5] WIPER CLEANER**
+
+**6] BATTERY 12V**
+
+**7] HC 05 BLUETOOTH MODULE**
+
+**8] BAREING**
+
+**9] CONNECTING WIRES**
