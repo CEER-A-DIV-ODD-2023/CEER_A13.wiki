@@ -1,11 +1,11 @@
 # PRIORITIZED OBJECTIVES
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|SAFETY|6|
-|EASY OF USE|9 |
-|PORTABLITY|5 |
-|USE OF|3 |
-|COST|7 |
+|SAFETY||
+|EASY OF USE||
+|PORTABLITY| |
+|USE OF| |
+|COST| |
 
 
 
@@ -13,11 +13,11 @@
 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----------------|-------|--------|--------|--------|--------|
-|SAFETY| 6| | | |
-|EASY OF USE|9 | | | |
-|PORTABLITY|5 | | | |
-|USE OF| 3| | | |
-|COST| 7| | | |
+|SAFETY| | | | |
+|EASY OF USE| | | | |
+|PORTABLITY| | | | |
+|USE OF| | | | |
+|COST| | | | |
 |SCORE(+)|-| | | |
 |SCORE(-)|-| | | |
 |TOTAL|30| | | |
