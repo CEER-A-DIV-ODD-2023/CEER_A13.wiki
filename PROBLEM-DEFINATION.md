@@ -1,4 +1,12 @@
-_**Increasing solar energy adoption has led to a growing demand for efficient and cost-effective maintenance of solar panels. The accumulation of dust, dirt, and other debris on solar panels reduces their energy output, making regular cleaning a necessity. The objective of this project is to design and develop an Automatic Solar Panel Cleaning Machine (ASPCM) that can autonomously clean solar panels without manual intervention. The ASPCM should be capable of removing various types of contaminants while being energy-efficient, environmentally friendly, and cost-effective. **_
+# PROBLEM DEFINATION 1
+ IT  HAS DRY BRUSH WHICH CAN CLEAN THE DUST ON SOLAR PANEL AND MAKE IT CLEAN , IT IS REMOTE CONTROL WHERE WE CAN TURN IT ON\OFF ON OUR OWN 
+ IT IS PORTABLE WHERE WE CAN SHIFT IT FROM ONE SOLARPANEL TO ANOTHER WHERE IT HAS DIMENSION OF 2^2^2 AND LIGHT WEIGHT BODY WHICH CAN COST UPTO 3000
+
+## PROBLEM DEFINATIONS 1.2
+  THIS  AUTOMATIC WHICH RUNS ON "5V SOCKET PLUG" MACHINE CAN DO THE WORK IN SCHEDULE IT CAN CLEAN THE SOLAR PANEL WITHOUT WATER WHICH HAS SAFETY MEASURES  
+  LIKE NOT TO TOUCH THE MAACHINE WHEN CURRENT IS ON OR KEEP IT AWAY FROM KIDS IT ALSO HELPS YOU IN SAVING CURRENT WHERE IT GOES AUTOMATICALLY OFF AFTER 
+  THE SCHEDULE IT  HAS DRY BRUSH WHICH CAN CLEAN THE DUST ON SOLAR PANEL AND MAKE IT CLEAN , IT IS REMOTE CONTROL WHERE WE CAN TURN IT ON\OFF ON OUR OWN 
+  IT IS PORTABLE WHERE WE CAN SHIFT IT FROM ONE SOLARPANEL TO ANOTHER WHERE IT HAS DIMENSION OF 2^2^2 AND LIGHT WEIGHT BODY WHICH CAN COST UPTO 3000
 
 
 # BASIC SURVEY AND REQUIREMENTS
