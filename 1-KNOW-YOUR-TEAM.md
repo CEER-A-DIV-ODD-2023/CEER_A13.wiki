@@ -1,6 +1,8 @@
-# TEAM DETAILS
+# TEAM A13
 
-## prof. Abhinay Gupta
+## TEAM DEATILS:
+
+### prof. Abhinay Gupta
 |sl.No.|NAME|BRANCH|PLACE|PICTURE|
 |------|----|------|-----|-------|
 |1.|SANJEEVKUMAR V ANGADI|CH|BELGAVI|![Sanju Photo ](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/b77f214f-b47a-467c-93fa-2423ba349aba)|
