@@ -1,53 +1,58 @@
-# DIMENSIONS OF SOLAR PANEL
-* LENGTH/HEIGHT=1600mm => 160cm
-* WIDTH = 1050mm => 105cm
-* LENGTH=40mm => 4cm
-* 1mm=0.1cm
-* HEIGHT=160cm
-* width=105cm
-* LENGTH=4cm
-
-# LINK 1
-### VOLUME
-* VOLUME = LENGTH * WIDTH * HEIGHT
-         = 4 * 105 * 160
-         = 67200cm^3
-###  MASS 
-MASS = VOLUME * DENSITY (WOOD)
-     = 67200cm^3*1.225 * 10^-3
-     = 84.336kg
-
-#  LINK 2
+#  LINK 1
 ## RACK
-* H=19.68 
-* W=1.905
-* T=2.501
- VOLUME= H * W * T
-       = 19.68 * 1.905 * 2.501
-       = 93.76cm^3
-* MASS = VOLUME * DENSITY
-       = 93.76cm^3 * 1.225 * 10^-3
-      = 0.1148kg
+ H=19.68cm
+ W=5cm
+ T=3.5sec
 
-# LINK 3
+* VOLUME= H * W * T
+       = 19.68 * 5 * 3.5
+       = 344.4cm^3
+* MASS = VOLUME * DENSITY 
+       =  1.185g/cm^2 = 408.14
+       = 0.408kg
+
+# LINK 2
 ## PINION 
 *VOLUME= L * H * T
        =2.974 *  0.738 * 19.024
        = 41.75 cm^3 
 
 *MASS = VOLUME * DENSITY
-      = 41.75 * 1.225 * 10^-3
-      = 0.0511kg
+      = 41.75 * 1.135 * 10^-3
+      = 49.478
+      =0.049kg
 
-# TOTAL MASS OF RACK & PINION
+# LINK 3 
+## BRUSH  
+H=16cm
+W=4cm
+T=2cm
+ * VOLUME=L * W * T
+         =16 * 4 * 2
+         =128cm^3
 
-*FORCE= MASS * G * COEFFICIENT OF FRICTION
-      = 0.1669 * 9.8 * 0.6
-      = 0.975492N
+* MASS= VOLUME * DENSITY
+      = 128cm^3 * 1.185g/cm^3
+      =151.68
+      =0.15168kg
+ 
+# TOTAL VOLUME 
+ * TOTAL VOLUME = 0.408 + 0.049 + 0.15168
+               =0.60868cm^3
+               =0.0060868kg
 
-*TORQUE= FORCE * RADIUS
-       = 0.975492 * 4
-       =3.901968
 
-# MOTOR SELECTION 
-DC MOTOR -> 8mm SHAFT , 200rpm , 12v
+* MASS = DENSITY * VOLUME 
+       = 1.185g/cm^3 * 0.00060868 
+       = 0.072128kg
+
+* FORCE = MASS * G * COEFFICIENT OF FRITION
+        =0.072128 * 9.8 * 0.6
+        = 0.042411 N
+
+* TORQUE=FORCE * RADIUS
+        = 0.042411 * 2 
+        =0.08482
+
+* MOTOR SELECTION 
+DC MOTOR = 60rpm , 12v
