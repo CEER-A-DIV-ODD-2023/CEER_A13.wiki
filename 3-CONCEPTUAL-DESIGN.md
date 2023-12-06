@@ -51,7 +51,8 @@
 ## SRN : 02FE23BME033
 ## MECHANISM : BELT MECHANISM
 
-![WhatsApp Image 2023-10-26 at 10 55 21 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/af0090b3-102c-48c2-920e-ad76733da158)
+![WhatsApp Image 2023-12-04 at 10 35 13_c995977e](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/112329888/87b5c3e7-3f00-4cc5-b13b-aa5c8ecb4c79)
+
 
 
 
