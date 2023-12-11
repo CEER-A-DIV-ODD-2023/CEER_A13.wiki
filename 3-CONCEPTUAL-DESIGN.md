@@ -1,7 +1,8 @@
 # ENGINEERING DESIGN 2
  
 # FUNCTION TREE
-![New Microsoft Office Word Document](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/0c5ad82a-1257-4dd3-bd02-a55139f7691f)
+![EXPO LAB](https://github.com/CEER-A-DIV-ODD-2023/CEER_A13/assets/147231710/36f83e4c-7705-47a9-8e08-8896f1ae936f)
+
 
 # FUNCTIONS
 |TEAM A13|Functions from User Perspective|Functions from Designer perspective|
